@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "iopi-cofre",
     "public": ".",
     "ignore": [
       "firebase.json",
